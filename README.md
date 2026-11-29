@@ -2,6 +2,8 @@
 
 2013년부터 코드를 씁니다. 요즘은 AI 서비스를 만듭니다.
 
+Building RL post-training on verified cyber tasks at CallvaAI / Storyweaver. Halo competition entry: [jooneyp/halo-secrl-competition](https://github.com/jooneyp/halo-secrl-competition)
+
 ---
 
 <img src="./profile-summary-card-output/nord_dark/0-profile-details.svg" />
